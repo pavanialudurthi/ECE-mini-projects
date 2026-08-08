@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ECE Mini Projects</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>⚡ ECE Mini Projects</h1>
+            <p>Explore Electronics & Communication Engineering Projects</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#components">Components</a>
+            <a href="#viva">Viva Questions</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+
+        <div class="container">
+
+            <h2>Welcome to ECE Mini Projects</h2>
+
+            <p>
+                Find simple and innovative Electronics & Communication
+                Engineering mini projects for students.
+            </p>
+
+            <a href="#projects" class="main-button">
+                Explore Projects
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search -->
+    <section class="search-section">
+
+        <div class="container">
+
+            <h2>🔎 Search Projects</h2>
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search project name..."
+                onkeyup="searchProjects()"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                🚀 ECE Mini Projects
+            </h2>
+
+            <div class="project-container">
+
+
+                <!-- Project 1 -->
+                <div class="project-card">
+
+                    <div class="project-icon">💡</div>
+
+                    <h3>Automatic Street Light</h3>
+
+                    <p>
+                        Automatically switches the street light ON
+                        during darkness using an LDR sensor.
+                    </p>
+
+                    <p>
+                        <strong>Components:</strong>
+                        LDR, LED, Transistor, Resistors
+                    </p>
+
+                    <button onclick="showDetails('Automatic Street Light')">
+                        View Details
+                    </button>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="project-card">
+
+                    <div class="project-icon">🔥</div>
+
+                    <h3>Fire Alarm System</h3>
+
+                    <p>
+                        Detects fire using a flame sensor and
+                        activates an alarm.
+                    </p>
+
+                    <p>
+                        <strong>Components:</strong>
+                        Flame Sensor, Buzzer, LED
+                    </p>
+
+                    <button onclick="showDetails('Fire Alarm System')">
+                        View Details
+                    </button>
+
+                </div>
+
+
+                <!-- Project 3 -->
+                <div class="project-card">
+
+                    <div class="project-icon">⛽</div>
+
+                    <h3>Gas Leakage Detector</h3>
+
+                    <p>
+                        Detects harmful gas leakage and gives
+                        an alert using a buzzer.
+                    </p>
+
+                    <p>
+                        <strong>Components:</strong>
+                        MQ-2 Sensor, Buzzer, Arduino
+                    </p>
+
+                    <button onclick="showDetails('Gas Leakage Detector')">
+                        View Details
+                    </button>
+
+                </div>
+
+
+                <!-- Project 4 -->
+                <div class="project-card">
+
+                    <div class="project-icon">🌧️</div>
+
+                    <h3>Rain Detection System</h3>
+
+                    <p>
+                        Detects rainfall using a rain sensor and
+                        provides an alert.
+                    </p>
+
+                    <p>
+                        <strong>Components:</strong>
+                        Rain Sensor, Buzzer, LED
+                    </p>
+
+                    <button onclick="showDetails('Rain Detection System')">
+                        View Details
+                    </button>
+
+                </div>
+
+
+                <!-- Project 5 -->
+                <div class="project-card">
+
+                    <div class="project-icon">💧</div>
+
+                    <h3>Water Level Indicator</h3>
+
+                    <p>
+                        Indicates different water levels using
+                        LEDs and sensors.
+                    </p>
+
+                    <p>
+                        <strong>Components:</strong>
+                        LEDs, Wires, Transistors
+                    </p>
+
+                    <button onclick="showDetails('Water Level Indicator')">
+                        View Details
+                    </button>
+
+                </div>
+
+
+                <!-- Project 6 -->
+                <div class="project-card">
+
+                    <div class="project-icon">❤️</div>
+
+                    <h3>Heart Rate Monitor</h3>
+
+                    <p>
+                        Measures heart rate using a suitable
+                        sensor and displays the reading.
+                    </p>
+
+                    <p>
+                        <strong>Components:</strong>
+                        Heart Rate Sensor, Arduino, LCD
+                    </p>
+
+                    <button onclick="showDetails('Heart Rate Monitor')">
+                        View Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Components -->
+    <section id="components" class="info-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                🔧 Common ECE Components
+            </h2>
+
+            <div class="component-container">
+
+                <div class="component-card">
+                    <h3>Arduino</h3>
+                    <p>
+                        A microcontroller development board used
+                        for electronics and embedded projects.
+                    </p>
+                </div>
+
+                <div class="component-card">
+                    <h3>LDR Sensor</h3>
+                    <p>
+                        A light-dependent resistor used to detect
+                        changes in light intensity.
+                    </p>
+                </div>
+
+                <div class="component-card">
+                    <h3>Ultrasonic Sensor</h3>
+                    <p>
+                        Used to measure distance using ultrasonic waves.
+                    </p>
+                </div>
+
+                <div class="component-card">
+                    <h3>MQ-2 Sensor</h3>
+                    <p>
+                        Used for detecting certain gases and smoke.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Viva -->
+    <section id="viva">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                🎓 ECE Viva Questions
+            </h2>
+
+            <div class="viva-container">
+
+                <div class="viva-card">
+                    <h3>What is a sensor?</h3>
+                    <p>
+                        A sensor is a device that detects a physical
+                        quantity and produces a corresponding signal.
+                    </p>
+                </div>
+
+                <div class="viva-card">
+                    <h3>What is Arduino?</h3>
+                    <p>
+                        Arduino is an open-source electronics platform
+                        based on microcontrollers.
+                    </p>
+                </div>
+
+                <div class="viva-card">
+                    <h3>What is an LDR?</h3>
+                    <p>
+                        LDR stands for Light Dependent Resistor.
+                        Its resistance changes with light intensity.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+
+        <div class="container">
+
+            <h2>📞 Contact</h2>
+
+            <p>
+                Have a project idea or suggestion?
+            </p>
+
+            <form onsubmit="sendMessage(event)">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 ECE Mini Projects | Designed for ECE Students
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

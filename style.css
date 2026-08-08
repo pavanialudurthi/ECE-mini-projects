@@ -1,0 +1,343 @@
+/* General */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #003b73, #0074b7);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+/* Navigation */
+
+nav {
+    background: #001f3f;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 16px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #0074b7;
+}
+
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #003b73;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #0074b7;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    background: #003b73;
+}
+
+
+/* Search */
+
+.search-section {
+    padding: 40px 20px;
+    text-align: center;
+    background: #eaf4ff;
+}
+
+.search-section h2 {
+    color: #003b73;
+    margin-bottom: 20px;
+}
+
+#searchBox {
+    width: 80%;
+    max-width: 600px;
+    padding: 15px;
+    border: 2px solid #0074b7;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+
+/* Section Titles */
+
+.section-title {
+    text-align: center;
+    color: #003b73;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+
+/* Projects */
+
+#projects {
+    padding: 60px 20px;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.project-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.project-card h3 {
+    color: #003b73;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: 10px;
+}
+
+.project-card button,
+.contact button {
+    background: #0074b7;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.project-card button:hover,
+.contact button:hover {
+    background: #003b73;
+}
+
+
+/* Components */
+
+.info-section {
+    background: #eaf4ff;
+    padding: 60px 20px;
+}
+
+.component-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.component-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+.component-card h3 {
+    color: #0074b7;
+    margin-bottom: 10px;
+}
+
+
+/* Viva */
+
+#viva {
+    padding: 60px 20px;
+}
+
+.viva-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.viva-card {
+    background: white;
+    padding: 25px;
+    border-left: 5px solid #0074b7;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+.viva-card h3 {
+    color: #003b73;
+    margin-bottom: 10px;
+}
+
+
+/* Contact */
+
+.contact {
+    background: #003b73;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact h2 {
+    margin-bottom: 10px;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 30px auto 0;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.contact textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contact button {
+    background: white;
+    color: #003b73;
+}
+
+
+/* Footer */
+
+footer {
+    background: #001f3f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .component-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .viva-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .project-container,
+    .component-container,
+    .viva-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+
+    #searchBox {
+        width: 100%;
+    }
+
+}
